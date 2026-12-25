@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:18:36.823Z",
+  "updatedAt": "2026-12-25T01:51:06.453Z",
   "sourceUrl": "https://www.mod.go.jp/j/press/events/",
   "seaSourceUrl": "https://www.mod.go.jp/msdf/event/index.html",
   "seaSources": [
@@ -356,8 +356,8 @@
     "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/YOKOHAMA/schedule_1.html",
     "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html"
   ],
-  "portVesselCheckedAt": "2026-12-25T01:18:36.824Z",
-  "portVesselCount": 252,
+  "portVesselCheckedAt": "2026-12-25T01:51:06.489Z",
+  "portVesselCount": 266,
   "portVessels": [
     {
       "id": "yokohama-0-TONG MAO 2",
@@ -751,7 +751,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-23-SEASPAN BRAVO",
+      "id": "yokohama-23-第二十六すみせ丸",
+      "name": "第二十六すみせ丸",
+      "callSign": "JD3829",
+      "country": "日本国",
+      "vesselClass": "セメント船",
+      "status": "係留中",
+      "berth": "MTK0C  住友大阪セメント岸壁",
+      "arrival": "12/24 19:00",
+      "departure": "12/26 06:00",
+      "agent": "丸全昭和運輸代理店",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-24-SEASPAN BRAVO",
       "name": "SEASPAN BRAVO",
       "callSign": "9VMW8",
       "country": "シンガポール共和国",
@@ -759,7 +776,7 @@
       "status": "係留中",
       "berth": "MC04C  南本牧ふ頭４号岸壁",
       "arrival": "12/24 19:16",
-      "departure": "12/25 16:30",
+      "departure": "12/25 17:00",
       "agent": "三菱倉庫横浜",
       "port": "横浜港（横浜市港湾局）",
       "area": "神奈川",
@@ -768,7 +785,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-24-MAERSK NARVIK",
+      "id": "yokohama-25-MAERSK NARVIK",
       "name": "MAERSK NARVIK",
       "callSign": "3EXX3",
       "country": "パナマ共和国",
@@ -785,7 +802,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-25-いくた",
+      "id": "yokohama-26-いくた",
       "name": "いくた",
       "callSign": "JD2239",
       "country": "日本国",
@@ -802,7 +819,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-26-JFEヴィーナス",
+      "id": "yokohama-27-JFEヴィーナス",
       "name": "JFEヴィーナス",
       "callSign": "7KCH",
       "country": "日本国",
@@ -819,7 +836,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-27-第五十七住若丸＆",
+      "id": "yokohama-28-第五十七住若丸＆",
       "name": "第五十七住若丸＆",
       "callSign": "KP0256",
       "country": "日本国",
@@ -836,7 +853,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-28-和丸",
+      "id": "yokohama-29-和丸",
       "name": "和丸",
       "callSign": "JK5384",
       "country": "日本国",
@@ -853,7 +870,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-29-SITC TOKUYAMA",
+      "id": "yokohama-30-SITC TOKUYAMA",
       "name": "SITC TOKUYAMA",
       "callSign": "VRSC2",
       "country": "香港（中華人民共和国）",
@@ -870,7 +887,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-30-MITSUI OCEAN FUJ",
+      "id": "yokohama-31-MITSUI OCEAN FUJ",
       "name": "MITSUI OCEAN FUJ",
       "callSign": "C6XC6",
       "country": "バハマ国",
@@ -887,7 +904,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-31-AKITA TRADER",
+      "id": "yokohama-32-AKITA TRADER",
       "name": "AKITA TRADER",
       "callSign": "5LLR9",
       "country": "リベリア共和国",
@@ -904,7 +921,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-32-CLOVER COLOSSUS",
+      "id": "yokohama-33-CLOVER COLOSSUS",
       "name": "CLOVER COLOSSUS",
       "callSign": "9V3387",
       "country": "シンガポール共和国",
@@ -921,7 +938,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-33-SITC KANTO",
+      "id": "yokohama-34-SITC KANTO",
       "name": "SITC KANTO",
       "callSign": "VROR6",
       "country": "香港（中華人民共和国）",
@@ -938,7 +955,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-34-SANTA BARBARA",
+      "id": "yokohama-35-SANTA BARBARA",
       "name": "SANTA BARBARA",
       "callSign": "OXCH2",
       "country": "デンマーク王国",
@@ -955,7 +972,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-35-NYK FUTAGO",
+      "id": "yokohama-36-NYK FUTAGO",
       "name": "NYK FUTAGO",
       "callSign": "9V8739",
       "country": "シンガポール共和国",
@@ -972,7 +989,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-36-陽周1",
+      "id": "yokohama-37-陽周1",
       "name": "陽周1",
       "callSign": "JD4896",
       "country": "日本国",
@@ -989,7 +1006,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-37-第二十令和丸&NK-",
+      "id": "yokohama-38-第二十令和丸&NK-",
       "name": "第二十令和丸&NK-",
       "callSign": "RP1270",
       "country": "日本国",
@@ -1006,7 +1023,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-38-三十七大盛丸",
+      "id": "yokohama-39-三十七大盛丸",
       "name": "三十七大盛丸",
       "callSign": "JJ3822",
       "country": "日本国",
@@ -1023,7 +1040,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-39-こはく",
+      "id": "yokohama-40-こはく",
       "name": "こはく",
       "callSign": "JD5046",
       "country": "日本国",
@@ -1040,7 +1057,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-40-FUTURE",
+      "id": "yokohama-41-FUTURE",
       "name": "FUTURE",
       "callSign": "3FSC7",
       "country": "パナマ共和国",
@@ -1057,7 +1074,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-41-WAN HAI 176",
+      "id": "yokohama-42-WAN HAI 176",
       "name": "WAN HAI 176",
       "callSign": "9V7683",
       "country": "シンガポール共和国",
@@ -1074,7 +1091,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-42-希洋丸",
+      "id": "yokohama-43-希洋丸",
       "name": "希洋丸",
       "callSign": "JD5332",
       "country": "日本国",
@@ -1091,7 +1108,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-43-蓉翔丸",
+      "id": "yokohama-44-蓉翔丸",
       "name": "蓉翔丸",
       "callSign": "JH3502",
       "country": "日本国",
@@ -1108,7 +1125,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-44-QIU JIN",
+      "id": "yokohama-45-QIU JIN",
       "name": "QIU JIN",
       "callSign": "BPZO2",
       "country": "中華人民共和国",
@@ -1125,7 +1142,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-45-第十八住若丸",
+      "id": "yokohama-46-第十八住若丸",
       "name": "第十八住若丸",
       "callSign": "JD4179",
       "country": "日本国",
@@ -1142,12 +1159,12 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-46-きたふじ＆紅-120",
+      "id": "yokohama-47-きたふじ＆紅-120",
       "name": "きたふじ＆紅-120",
       "callSign": "RP1269",
       "country": "日本国",
       "vesselClass": "その他の船舶",
-      "status": "実績",
+      "status": "係留中",
       "berth": "V5071  港内",
       "arrival": "12/25 10:29",
       "departure": "12/25 12:00",
@@ -1159,7 +1176,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-47-真海",
+      "id": "yokohama-48-真海",
       "name": "真海",
       "callSign": "JD3711",
       "country": "日本国",
@@ -1176,7 +1193,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-48-皇永丸",
+      "id": "yokohama-49-皇永丸",
       "name": "皇永丸",
       "callSign": "JD3140",
       "country": "日本国",
@@ -1193,7 +1210,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-49-しらかば＆紅-130",
+      "id": "yokohama-50-しらかば＆紅-130",
       "name": "しらかば＆紅-130",
       "callSign": "RP0976",
       "country": "日本国",
@@ -1210,7 +1227,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-50-和丸",
+      "id": "yokohama-51-和丸",
       "name": "和丸",
       "callSign": "JK5384",
       "country": "日本国",
@@ -1227,7 +1244,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-51-CMA CGM SPIRIT",
+      "id": "yokohama-52-CMA CGM SPIRIT",
       "name": "CMA CGM SPIRIT",
       "callSign": "9HA6339",
       "country": "マルタ共和国",
@@ -1244,7 +1261,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-52-JFE黄隆",
+      "id": "yokohama-53-JFE黄隆",
       "name": "JFE黄隆",
       "callSign": "JD5511",
       "country": "日本国",
@@ -1261,7 +1278,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-53-きぬうら丸",
+      "id": "yokohama-54-きぬうら丸",
       "name": "きぬうら丸",
       "callSign": "JD2329",
       "country": "日本国",
@@ -1278,12 +1295,12 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-54-ARIETTA",
+      "id": "yokohama-55-ARIETTA",
       "name": "ARIETTA",
       "callSign": "3E6109",
       "country": "パナマ共和国",
       "vesselClass": "一般貨物船",
-      "status": "申請",
+      "status": "決定",
       "berth": "HB01C  本牧ふ頭Ｂ突堤１号岸壁",
       "arrival": "12/25 14:55",
       "departure": "12/27 16:00",
@@ -1295,7 +1312,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-55-EVER WEB",
+      "id": "yokohama-56-EVER WEB",
       "name": "EVER WEB",
       "callSign": "9V7801",
       "country": "シンガポール共和国",
@@ -1312,7 +1329,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-56-CFT-1",
+      "id": "yokohama-57-CFT-1",
       "name": "CFT-1",
       "callSign": "RP0305",
       "country": "日本国",
@@ -1329,7 +1346,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-57-SINOTRANS KEELUN",
+      "id": "yokohama-58-SINOTRANS KEELUN",
       "name": "SINOTRANS KEELUN",
       "callSign": "VRQA6",
       "country": "香港（中華人民共和国）",
@@ -1346,7 +1363,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-58-VICTORY STAR",
+      "id": "yokohama-59-VICTORY STAR",
       "name": "VICTORY STAR",
       "callSign": "VRVY4",
       "country": "香港（中華人民共和国）",
@@ -1354,7 +1371,7 @@
       "status": "決定",
       "berth": "HD01C  本牧ふ頭Ｄ突堤１号岸壁",
       "arrival": "12/25 18:59",
-      "departure": "",
+      "departure": "12/26 05:00",
       "agent": "日本通運㈱横浜港運",
       "port": "横浜港（横浜市港湾局）",
       "area": "神奈川",
@@ -1363,7 +1380,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-59-WAN HAI 357",
+      "id": "yokohama-60-WAN HAI 357",
       "name": "WAN HAI 357",
       "callSign": "9V7389",
       "country": "シンガポール共和国",
@@ -1371,7 +1388,7 @@
       "status": "決定",
       "berth": "HC05C  本牧ふ頭Ｃ突堤５号岸壁",
       "arrival": "12/25 18:59",
-      "departure": "",
+      "departure": "12/26 16:00",
       "agent": "YSｴｰｼﾞｪﾝｼｰ",
       "port": "横浜港（横浜市港湾局）",
       "area": "神奈川",
@@ -1380,7 +1397,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-60-CFT-5",
+      "id": "yokohama-61-CFT-5",
       "name": "CFT-5",
       "callSign": "RP0308",
       "country": "日本国",
@@ -1397,7 +1414,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-61-飛鳥Ⅲ",
+      "id": "yokohama-62-飛鳥Ⅲ",
       "name": "飛鳥Ⅲ",
       "callSign": "7KOY",
       "country": "日本国",
@@ -1414,7 +1431,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-62-HMM IVY",
+      "id": "yokohama-63-HMM IVY",
       "name": "HMM IVY",
       "callSign": "3E8508",
       "country": "パナマ共和国",
@@ -1431,7 +1448,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-63-RCC EUROPE",
+      "id": "yokohama-64-RCC EUROPE",
       "name": "RCC EUROPE",
       "callSign": "C6WY7",
       "country": "バハマ国",
@@ -1448,12 +1465,12 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-64-GREEN ITALIA",
+      "id": "yokohama-65-GREEN ITALIA",
       "name": "GREEN ITALIA",
       "callSign": "C6WH9",
       "country": "バハマ国",
       "vesselClass": "一般貨物船",
-      "status": "申請",
+      "status": "調整",
       "berth": "DM0DC  出田町ふ頭Ｄ号岸壁",
       "arrival": "12/26 07:10",
       "departure": "12/26 17:00",
@@ -1465,7 +1482,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-65-SUNLIGHT ACE",
+      "id": "yokohama-66-SUNLIGHT ACE",
       "name": "SUNLIGHT ACE",
       "callSign": "3EID4",
       "country": "パナマ共和国",
@@ -1482,7 +1499,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-66-SITC OSAKA",
+      "id": "yokohama-67-SMC COLUMBUS",
+      "name": "SMC COLUMBUS",
+      "callSign": "3E8280",
+      "country": "パナマ共和国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HBC1C  本牧ふ頭ＢＣ突堤間１号岸壁",
+      "arrival": "12/26 07:29",
+      "departure": "12/26 16:00",
+      "agent": "日本通運㈱横浜港運",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-68-SITC OSAKA",
       "name": "SITC OSAKA",
       "callSign": "VRLD6",
       "country": "香港（中華人民共和国）",
@@ -1499,7 +1533,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-67-日翔丸",
+      "id": "yokohama-69-日翔丸",
       "name": "日翔丸",
       "callSign": "JD4350",
       "country": "日本国",
@@ -1516,7 +1550,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-68-IRENES SOUTHERN",
+      "id": "yokohama-70-IRENES SOUTHERN",
       "name": "IRENES SOUTHERN",
       "callSign": "5BBM4",
       "country": "キプロス共和国",
@@ -1533,7 +1567,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-69-SITC SHUNHE",
+      "id": "yokohama-71-SITC SHUNHE",
       "name": "SITC SHUNHE",
       "callSign": "VRVF2",
       "country": "香港（中華人民共和国）",
@@ -1550,7 +1584,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-70-ﾊﾟｼﾌｨｯｸ ｼｰｶﾞﾙ",
+      "id": "yokohama-72-ﾊﾟｼﾌｨｯｸ ｼｰｶﾞﾙ",
       "name": "ﾊﾟｼﾌｨｯｸ ｼｰｶﾞﾙ",
       "callSign": "JNZD",
       "country": "日本国",
@@ -1567,7 +1601,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-71-GRAND LEGACY",
+      "id": "yokohama-73-GRAND LEGACY",
       "name": "GRAND LEGACY",
       "callSign": "V7B3385",
       "country": "マーシャル諸島共和国",
@@ -1575,7 +1609,7 @@
       "status": "調整",
       "berth": "DKC4C  ＤＣ４",
       "arrival": "12/26 07:55",
-      "departure": "",
+      "departure": "12/26 15:55",
       "agent": "ﾀﾞｲﾄｰｺｰﾎﾟ京浜船舶",
       "port": "横浜港（横浜市港湾局）",
       "area": "神奈川",
@@ -1584,7 +1618,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-72-MERCURY LEADER",
+      "id": "yokohama-74-MERCURY LEADER",
       "name": "MERCURY LEADER",
       "callSign": "7JZX",
       "country": "日本国",
@@ -1592,7 +1626,7 @@
       "status": "調整",
       "berth": "NS01C  日産自動車本牧専用岸壁１号",
       "arrival": "12/26 08:00",
-      "departure": "",
+      "departure": "12/26 12:00",
       "agent": "郵船ｺｰﾃﾞｨｱﾙ",
       "port": "横浜港（横浜市港湾局）",
       "area": "神奈川",
@@ -1601,7 +1635,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-73-HARVEST LEADER",
+      "id": "yokohama-75-HARVEST LEADER",
       "name": "HARVEST LEADER",
       "callSign": "C6AX8",
       "country": "バハマ国",
@@ -1618,7 +1652,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-74-CNC SERVAL",
+      "id": "yokohama-76-CNC SERVAL",
       "name": "CNC SERVAL",
       "callSign": "9V8612",
       "country": "シンガポール共和国",
@@ -1635,7 +1669,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-75-SITC KWANGYANG",
+      "id": "yokohama-77-SITC KWANGYANG",
       "name": "SITC KWANGYANG",
       "callSign": "VRJQ9",
       "country": "香港（中華人民共和国）",
@@ -1652,24 +1686,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-76-MERCURY LEADER",
-      "name": "MERCURY LEADER",
-      "callSign": "7JZX",
-      "country": "日本国",
-      "vesselClass": "自動車専用船",
-      "status": "申請",
-      "berth": "DKP3C  大黒ふ頭Ｐ－３号岸壁",
-      "arrival": "12/26 13:20",
-      "departure": "12/27 15:00",
-      "agent": "郵船ｺｰﾃﾞｨｱﾙ",
-      "port": "横浜港（横浜市港湾局）",
-      "area": "神奈川",
-      "sourceGroup": "横浜市港湾局",
-      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
-      "category": "commercial"
-    },
-    {
-      "id": "yokohama-77-ETERNAL ACE",
+      "id": "yokohama-78-ETERNAL ACE",
       "name": "ETERNAL ACE",
       "callSign": "7KKB",
       "country": "日本国",
@@ -1686,14 +1703,31 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-78-GRAND LEGACY",
+      "id": "yokohama-79-MERCURY LEADER",
+      "name": "MERCURY LEADER",
+      "callSign": "7JZX",
+      "country": "日本国",
+      "vesselClass": "自動車専用船",
+      "status": "申請",
+      "berth": "DKP3C  大黒ふ頭Ｐ－３号岸壁",
+      "arrival": "",
+      "departure": "12/27 16:00",
+      "agent": "郵船ｺｰﾃﾞｨｱﾙ",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-80-GRAND LEGACY",
       "name": "GRAND LEGACY",
       "callSign": "V7B3385",
       "country": "マーシャル諸島共和国",
       "vesselClass": "自動車専用船",
       "status": "申請",
       "berth": "DKT5C  大黒ふ頭Ｔ－５号岸壁",
-      "arrival": "12/26 17:10",
+      "arrival": "",
       "departure": "12/27 02:00",
       "agent": "ﾀﾞｲﾄｰｺｰﾎﾟ京浜船舶",
       "port": "横浜港（横浜市港湾局）",
@@ -1703,7 +1737,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-79-さるびあ丸",
+      "id": "yokohama-81-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -1720,7 +1754,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-80-STAR VOYAGER",
+      "id": "yokohama-82-STAR VOYAGER",
       "name": "STAR VOYAGER",
       "callSign": "D7FU",
       "country": "大韓民国",
@@ -1737,7 +1771,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-81-ETERNAL ACE",
+      "id": "yokohama-83-ETERNAL ACE",
       "name": "ETERNAL ACE",
       "callSign": "7KKB",
       "country": "日本国",
@@ -1754,7 +1788,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-82-ONE DANIELLA",
+      "id": "yokohama-84-ONE DANIELLA",
       "name": "ONE DANIELLA",
       "callSign": "9VFC2",
       "country": "シンガポール共和国",
@@ -1771,7 +1805,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-83-八幡丸＆JFE N5",
+      "id": "yokohama-85-八幡丸＆JFE N5",
       "name": "八幡丸＆JFE N5",
       "callSign": "RP0290",
       "country": "日本国",
@@ -1788,7 +1822,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-84-HORIZON HIGHWAY",
+      "id": "yokohama-86-HORIZON HIGHWAY",
       "name": "HORIZON HIGHWAY",
       "callSign": "3FVP9",
       "country": "パナマ共和国",
@@ -1805,12 +1839,12 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-85-ASIAN EXPLORER",
+      "id": "yokohama-87-ASIAN EXPLORER",
       "name": "ASIAN EXPLORER",
       "callSign": "3ECL8",
       "country": "パナマ共和国",
       "vesselClass": "自動車専用船",
-      "status": "申請",
+      "status": "調整",
       "berth": "DKT2C  大黒ふ頭Ｔ－２号岸壁",
       "arrival": "12/27 07:10",
       "departure": "12/27 14:55",
@@ -1822,15 +1856,15 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-86-DON JUAN",
+      "id": "yokohama-88-DON JUAN",
       "name": "DON JUAN",
       "callSign": "SGIX",
       "country": "スウェーデン王国",
       "vesselClass": "自動車専用船",
       "status": "申請",
-      "berth": "DKT3C  大黒ふ頭Ｔ－３号岸壁",
+      "berth": "DKT6C  大黒ふ頭Ｔ－６号岸壁",
       "arrival": "12/27 07:10",
-      "departure": "12/27 19:00",
+      "departure": "12/27 23:59",
       "agent": "東海運内航",
       "port": "横浜港（横浜市港湾局）",
       "area": "神奈川",
@@ -1839,7 +1873,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-87-SUNRISE ACE",
+      "id": "yokohama-89-SUNRISE ACE",
       "name": "SUNRISE ACE",
       "callSign": "7KWH",
       "country": "日本国",
@@ -1856,7 +1890,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-88-CELSIUS EMMEN",
+      "id": "yokohama-90-CELSIUS EMMEN",
       "name": "CELSIUS EMMEN",
       "callSign": "CQ3004",
       "country": "ポルトガル共和国",
@@ -1873,7 +1907,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-89-TSINGTAO EXPRESS",
+      "id": "yokohama-91-HEUNG-A HAIPHONG",
+      "name": "HEUNG-A HAIPHONG",
+      "callSign": "D7NC",
+      "country": "大韓民国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HC09C  本牧ふ頭Ｃ突堤９号岸壁",
+      "arrival": "12/27 07:29",
+      "departure": "12/27 17:00",
+      "agent": "住友倉庫ＢＣＢＣ分",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-92-TSINGTAO EXPRESS",
       "name": "TSINGTAO EXPRESS",
       "callSign": "5LLI8",
       "country": "リベリア共和国",
@@ -1890,7 +1941,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-90-希洋丸",
+      "id": "yokohama-93-希洋丸",
       "name": "希洋丸",
       "callSign": "JD5332",
       "country": "日本国",
@@ -1907,7 +1958,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-91-ASIAN INFINITY",
+      "id": "yokohama-94-ASIAN INFINITY",
       "name": "ASIAN INFINITY",
       "callSign": "V7B3178",
       "country": "マーシャル諸島共和国",
@@ -1924,7 +1975,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-92-WESTERN HIGHWAY",
+      "id": "yokohama-95-CMA CGM TANYA",
+      "name": "CMA CGM TANYA",
+      "callSign": "9HA4199",
+      "country": "マルタ共和国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HD05C  本牧ふ頭Ｄ突堤５号岸壁",
+      "arrival": "12/27 12:29",
+      "departure": "12/28 19:00",
+      "agent": "住友倉庫代理店課",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-96-WESTERN HIGHWAY",
       "name": "WESTERN HIGHWAY",
       "callSign": "3EJK5",
       "country": "パナマ共和国",
@@ -1941,7 +2009,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-93-CHANG LI",
+      "id": "yokohama-97-YM INTERACTION",
+      "name": "YM INTERACTION",
+      "callSign": "A8KS7",
+      "country": "リベリア共和国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HD01C  本牧ふ頭Ｄ突堤１号岸壁",
+      "arrival": "12/27 17:29",
+      "departure": "12/28 04:00",
+      "agent": "日本通運㈱横浜港運",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-98-CHANG LI",
       "name": "CHANG LI",
       "callSign": "BQKZ8",
       "country": "中華人民共和国",
@@ -1958,7 +2043,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-94-さるびあ丸",
+      "id": "yokohama-99-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -1975,7 +2060,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-95-ATHOS I",
+      "id": "yokohama-100-ATHOS I",
       "name": "ATHOS I",
       "callSign": "D5FO4",
       "country": "リベリア共和国",
@@ -1992,7 +2077,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-96-SITC SHANGHAI",
+      "id": "yokohama-101-JI YU",
+      "name": "JI YU",
+      "callSign": "9LS2184",
+      "country": "シエラレオネ共和国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HC08C  本牧ふ頭Ｃ突堤８号岸壁",
+      "arrival": "12/27 18:59",
+      "departure": "12/27 23:59",
+      "agent": "住友倉庫ＢＣＢＣ分",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-102-SITC SHANGHAI",
       "name": "SITC SHANGHAI",
       "callSign": "VROF8",
       "country": "香港（中華人民共和国）",
@@ -2009,7 +2111,58 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-97-ASIATIC PRIDE",
+      "id": "yokohama-103-JI YONG",
+      "name": "JI YONG",
+      "callSign": "3E8459",
+      "country": "パナマ共和国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "MC03C  南本牧ふ頭３号岸壁",
+      "arrival": "12/28 03:01",
+      "departure": "12/28 13:00",
+      "agent": "住友倉庫代理店課",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-104-WORLD NOVA",
+      "name": "WORLD NOVA",
+      "callSign": "D8QW",
+      "country": "大韓民国",
+      "vesselClass": "一般貨物船",
+      "status": "調整",
+      "berth": "HA05C  ＨＡ５",
+      "arrival": "12/28 06:55",
+      "departure": "",
+      "agent": "京浜港運",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-105-MINDORO",
+      "name": "MINDORO",
+      "callSign": "H8HI",
+      "country": "パナマ共和国",
+      "vesselClass": "自動車専用船",
+      "status": "調整",
+      "berth": "HB02C  本牧ふ頭Ｂ突堤２号岸壁",
+      "arrival": "12/28 06:55",
+      "departure": "12/28 16:00",
+      "agent": "澁澤倉庫横浜営業",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-106-ASIATIC PRIDE",
       "name": "ASIATIC PRIDE",
       "callSign": "9V6955",
       "country": "シンガポール共和国",
@@ -2026,7 +2179,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-98-KAMNIK",
+      "id": "yokohama-107-KAMNIK",
       "name": "KAMNIK",
       "callSign": "3FAG3",
       "country": "パナマ共和国",
@@ -2043,7 +2196,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-99-GREEN RACCOON",
+      "id": "yokohama-108-GREEN RACCOON",
       "name": "GREEN RACCOON",
       "callSign": "3E4059",
       "country": "パナマ共和国",
@@ -2060,7 +2213,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-100-DAEDALUS LEADER",
+      "id": "yokohama-109-DAEDALUS LEADER",
       "name": "DAEDALUS LEADER",
       "callSign": "7JGF",
       "country": "日本国",
@@ -2077,7 +2230,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-101-CANADIAN HIGHWAY",
+      "id": "yokohama-110-CANADIAN HIGHWAY",
       "name": "CANADIAN HIGHWAY",
       "callSign": "3EVW3",
       "country": "パナマ共和国",
@@ -2094,7 +2247,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-102-TARAGO",
+      "id": "yokohama-111-TARAGO",
       "name": "TARAGO",
       "callSign": "LAPN5",
       "country": "ノルウェー王国",
@@ -2111,7 +2264,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-103-SANTA TERESA MAE",
+      "id": "yokohama-112-OSG BEAUTEC",
+      "name": "OSG BEAUTEC",
+      "callSign": "VRBO4",
+      "country": "香港（中華人民共和国）",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HD01C  本牧ふ頭Ｄ突堤１号岸壁",
+      "arrival": "12/28 07:29",
+      "departure": "12/28 14:00",
+      "agent": "日本通運㈱横浜港運",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-113-SANTA TERESA MAE",
       "name": "SANTA TERESA MAE",
       "callSign": "OXAW2",
       "country": "デンマーク王国",
@@ -2128,24 +2298,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-104-MINDORO",
-      "name": "MINDORO",
-      "callSign": "H8HI",
-      "country": "パナマ共和国",
-      "vesselClass": "自動車専用船",
-      "status": "申請",
-      "berth": "HB02C  本牧ふ頭Ｂ突堤２号岸壁",
-      "arrival": "12/28 07:55",
-      "departure": "12/28 16:00",
-      "agent": "澁澤倉庫横浜営業",
-      "port": "横浜港（横浜市港湾局）",
-      "area": "神奈川",
-      "sourceGroup": "横浜市港湾局",
-      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
-      "category": "commercial"
-    },
-    {
-      "id": "yokohama-105-NAGOYA TOWER",
+      "id": "yokohama-114-NAGOYA TOWER",
       "name": "NAGOYA TOWER",
       "callSign": "D5DG5",
       "country": "リベリア共和国",
@@ -2162,7 +2315,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-106-ＪＦＥマーキュリ",
+      "id": "yokohama-115-ＪＦＥマーキュリ",
       "name": "ＪＦＥマーキュリ",
       "callSign": "JD2719",
       "country": "日本国",
@@ -2179,7 +2332,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-107-力栄",
+      "id": "yokohama-116-力栄",
       "name": "力栄",
       "callSign": "JD5545",
       "country": "日本国",
@@ -2196,7 +2349,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-108-EURASIAN HIGHWAY",
+      "id": "yokohama-117-EURASIAN HIGHWAY",
       "name": "EURASIAN HIGHWAY",
       "callSign": "7JKY",
       "country": "日本国",
@@ -2213,7 +2366,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-109-GREEN RACCOON",
+      "id": "yokohama-118-A FLENSBURG",
+      "name": "A FLENSBURG",
+      "callSign": "C6LI3",
+      "country": "バハマ国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "DKT9C  大黒ふ頭Ｔ－９号岸壁",
+      "arrival": "12/28 18:09",
+      "departure": "",
+      "agent": "東京ﾏﾘﾝｻｰﾋﾞｽ",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-119-GREEN RACCOON",
       "name": "GREEN RACCOON",
       "callSign": "3E4059",
       "country": "パナマ共和国",
@@ -2230,7 +2400,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-110-MARTI STAR Ⅱ",
+      "id": "yokohama-120-DONGJIN VENUS",
+      "name": "DONGJIN VENUS",
+      "callSign": "DSRE9",
+      "country": "大韓民国",
+      "vesselClass": "フルコンテナ船",
+      "status": "調整",
+      "berth": "HD01C  本牧ふ頭Ｄ突堤１号岸壁",
+      "arrival": "12/28 18:59",
+      "departure": "",
+      "agent": "日本通運㈱横浜港運",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "commercial"
+    },
+    {
+      "id": "yokohama-121-MARTI STAR Ⅱ",
       "name": "MARTI STAR Ⅱ",
       "callSign": "5LUF2",
       "country": "リベリア共和国",
@@ -2247,7 +2434,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-111-PRESIDENT MONROE",
+      "id": "yokohama-122-PRESIDENT MONROE",
       "name": "PRESIDENT MONROE",
       "callSign": "WPMF",
       "country": "アメリカ合衆国",
@@ -2264,7 +2451,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-112-MAERSK BALTIMORE",
+      "id": "yokohama-123-MAERSK BALTIMORE",
       "name": "MAERSK BALTIMORE",
       "callSign": "OZCX2",
       "country": "デンマーク王国",
@@ -2281,7 +2468,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-113-EURASIAN HIGHWAY",
+      "id": "yokohama-124-EURASIAN HIGHWAY",
       "name": "EURASIAN HIGHWAY",
       "callSign": "7JKY",
       "country": "日本国",
@@ -2298,7 +2485,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-114-MALAYSIA PASSION",
+      "id": "yokohama-125-MALAYSIA PASSION",
       "name": "MALAYSIA PASSION",
       "callSign": "9WUQ7",
       "country": "マレーシア",
@@ -2315,7 +2502,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-115-TRANS FUTURE 10",
+      "id": "yokohama-126-TRANS FUTURE 10",
       "name": "TRANS FUTURE 10",
       "callSign": "3FEN2",
       "country": "パナマ共和国",
@@ -2332,7 +2519,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-116-AZUL ACE",
+      "id": "yokohama-127-AZUL ACE",
       "name": "AZUL ACE",
       "callSign": "HPGP",
       "country": "パナマ共和国",
@@ -2349,7 +2536,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-117-SUNRISE ACE",
+      "id": "yokohama-128-SUNRISE ACE",
       "name": "SUNRISE ACE",
       "callSign": "7KWH",
       "country": "日本国",
@@ -2366,7 +2553,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-118-AIDA",
+      "id": "yokohama-129-AIDA",
       "name": "AIDA",
       "callSign": "T8A5667",
       "country": "パラオ共和国",
@@ -2383,7 +2570,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-119-MISHIMA",
+      "id": "yokohama-130-MISHIMA",
       "name": "MISHIMA",
       "callSign": "3FXF9",
       "country": "パナマ共和国",
@@ -2400,7 +2587,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-120-DENEB LEADER",
+      "id": "yokohama-131-DENEB LEADER",
       "name": "DENEB LEADER",
       "callSign": "3EKQ",
       "country": "パナマ共和国",
@@ -2417,7 +2604,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-121-SUNSHINE ACE",
+      "id": "yokohama-132-SUNSHINE ACE",
       "name": "SUNSHINE ACE",
       "callSign": "C6XN6",
       "country": "バハマ国",
@@ -2434,7 +2621,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-122-PROGRESS ACE",
+      "id": "yokohama-133-PROGRESS ACE",
       "name": "PROGRESS ACE",
       "callSign": "HPQI",
       "country": "パナマ共和国",
@@ -2451,7 +2638,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-123-TIANJIN HIGHWAY",
+      "id": "yokohama-134-TIANJIN HIGHWAY",
       "name": "TIANJIN HIGHWAY",
       "callSign": "3EDE7",
       "country": "パナマ共和国",
@@ -2468,7 +2655,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-124-GRACE RORO",
+      "id": "yokohama-135-GRACE RORO",
       "name": "GRACE RORO",
       "callSign": "3E6966",
       "country": "パナマ共和国",
@@ -2485,7 +2672,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-125-MARGUERITE ACE",
+      "id": "yokohama-136-MARGUERITE ACE",
       "name": "MARGUERITE ACE",
       "callSign": "3EQH",
       "country": "パナマ共和国",
@@ -2502,7 +2689,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-126-MORNING LAURA",
+      "id": "yokohama-137-MORNING LAURA",
       "name": "MORNING LAURA",
       "callSign": "V7A3285",
       "country": "マーシャル諸島共和国",
@@ -2519,7 +2706,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-127-AZUL ACE",
+      "id": "yokohama-138-AZUL ACE",
       "name": "AZUL ACE",
       "callSign": "HPGP",
       "country": "パナマ共和国",
@@ -2536,7 +2723,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-128-さるびあ丸",
+      "id": "yokohama-139-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2553,7 +2740,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-129-さるびあ丸",
+      "id": "yokohama-140-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2570,7 +2757,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-130-CHESAPEAKE HIGHW",
+      "id": "yokohama-141-CHESAPEAKE HIGHW",
       "name": "CHESAPEAKE HIGHW",
       "callSign": "3FPH4",
       "country": "パナマ共和国",
@@ -2587,7 +2774,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-131-TRAWIND SHANGHAI",
+      "id": "yokohama-142-飛鳥Ⅲ",
+      "name": "飛鳥Ⅲ",
+      "callSign": "7KOY",
+      "country": "日本国",
+      "vesselClass": "客船",
+      "status": "調整",
+      "berth": "OS0CC  大さん橋ふ頭Ｃ号岸壁",
+      "arrival": "01/04 10:30",
+      "departure": "01/05 17:00",
+      "agent": "郵船ｺｰﾃﾞｨｱﾙ",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "cruise"
+    },
+    {
+      "id": "yokohama-143-TRAWIND SHANGHAI",
       "name": "TRAWIND SHANGHAI",
       "callSign": "V7B3386",
       "country": "マーシャル諸島共和国",
@@ -2604,7 +2808,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-132-AQUARIUS LEADER",
+      "id": "yokohama-144-AQUARIUS LEADER",
       "name": "AQUARIUS LEADER",
       "callSign": "3EAX2",
       "country": "パナマ共和国",
@@ -2621,7 +2825,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-133-GLOBAL ACONCAGUA",
+      "id": "yokohama-145-GLOBAL ACONCAGUA",
       "name": "GLOBAL ACONCAGUA",
       "callSign": "V7A3714",
       "country": "マーシャル諸島共和国",
@@ -2638,7 +2842,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-134-GRANDE SHANGHAI",
+      "id": "yokohama-146-GRANDE SHANGHAI",
       "name": "GRANDE SHANGHAI",
       "callSign": "IBED",
       "country": "イタリア共和国",
@@ -2655,7 +2859,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-135-LAKE TAZAWA",
+      "id": "yokohama-147-LAKE TAZAWA",
       "name": "LAKE TAZAWA",
       "callSign": "5LJZ9",
       "country": "リベリア共和国",
@@ -2672,7 +2876,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-136-MALAYSIA BRAVE",
+      "id": "yokohama-148-MALAYSIA BRAVE",
       "name": "MALAYSIA BRAVE",
       "callSign": "9WTO5",
       "country": "マレーシア",
@@ -2689,7 +2893,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-137-さるびあ丸",
+      "id": "yokohama-149-MITSUI OCEAN SAK",
+      "name": "MITSUI OCEAN SAK",
+      "callSign": "7KVW",
+      "country": "日本国",
+      "vesselClass": "客船",
+      "status": "調整",
+      "berth": "SK09C  新港ふ頭９号岸壁",
+      "arrival": "01/08 09:00",
+      "departure": "01/08 17:00",
+      "agent": "(株)リライフ",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "cruise"
+    },
+    {
+      "id": "yokohama-150-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2706,7 +2927,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-138-ASIAN PROSPERITY",
+      "id": "yokohama-151-ASIAN PROSPERITY",
       "name": "ASIAN PROSPERITY",
       "callSign": "5LHV7",
       "country": "リベリア共和国",
@@ -2723,7 +2944,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-139-SPECTRUM OF THE",
+      "id": "yokohama-152-MITSUI OCEAN SAK",
+      "name": "MITSUI OCEAN SAK",
+      "callSign": "7KVW",
+      "country": "日本国",
+      "vesselClass": "客船",
+      "status": "調整",
+      "berth": "SK09C  新港ふ頭９号岸壁",
+      "arrival": "01/10 09:00",
+      "departure": "01/10 17:00",
+      "agent": "(株)リライフ",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "cruise"
+    },
+    {
+      "id": "yokohama-153-SPECTRUM OF THE",
       "name": "SPECTRUM OF THE",
       "callSign": "5BDR6",
       "country": "キプロス共和国",
@@ -2740,7 +2978,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-140-さるびあ丸",
+      "id": "yokohama-154-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2757,7 +2995,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-141-VENUS SPIRIT",
+      "id": "yokohama-155-VENUS SPIRIT",
       "name": "VENUS SPIRIT",
       "callSign": "A8YD8",
       "country": "リベリア共和国",
@@ -2774,7 +3012,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-142-WONDERFUL GRACE",
+      "id": "yokohama-156-WONDERFUL GRACE",
       "name": "WONDERFUL GRACE",
       "callSign": "DUIG",
       "country": "フィリピン共和国",
@@ -2791,7 +3029,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-143-POSITIVE PIONEER",
+      "id": "yokohama-157-POSITIVE PIONEER",
       "name": "POSITIVE PIONEER",
       "callSign": "H3YB",
       "country": "パナマ共和国",
@@ -2808,7 +3046,24 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-144-さるびあ丸",
+      "id": "yokohama-158-MITSUI OCEAN SAK",
+      "name": "MITSUI OCEAN SAK",
+      "callSign": "7KVW",
+      "country": "日本国",
+      "vesselClass": "客船",
+      "status": "調整",
+      "berth": "SK09C  新港ふ頭９号岸壁",
+      "arrival": "01/14 09:00",
+      "departure": "01/14 17:00",
+      "agent": "(株)リライフ",
+      "port": "横浜港（横浜市港湾局）",
+      "area": "神奈川",
+      "sourceGroup": "横浜市港湾局",
+      "sourceUrl": "https://www.port.city.yokohama.lg.jp/APP/Pves0040InPlanC?cbo_cberth=&cbo_status=&hid_gamenid=Jyoho04&hid_sessionid=&hid_userid=&txt_callsign=&txt_cetad=&txt_cetam=&txt_cetay=",
+      "category": "cruise"
+    },
+    {
+      "id": "yokohama-159-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2825,7 +3080,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-145-さるびあ丸",
+      "id": "yokohama-160-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2842,7 +3097,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-146-PULAU TIOMAN",
+      "id": "yokohama-161-PULAU TIOMAN",
       "name": "PULAU TIOMAN",
       "callSign": "3EYO9",
       "country": "パナマ共和国",
@@ -2859,7 +3114,7 @@
       "category": "commercial"
     },
     {
-      "id": "yokohama-147-さるびあ丸",
+      "id": "yokohama-162-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2876,7 +3131,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-148-さるびあ丸",
+      "id": "yokohama-163-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2893,7 +3148,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-149-さるびあ丸",
+      "id": "yokohama-164-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -2910,7 +3165,7 @@
       "category": "cruise"
     },
     {
-      "id": "yokohama-150-さるびあ丸",
+      "id": "yokohama-165-さるびあ丸",
       "name": "さるびあ丸",
       "callSign": "7KGA",
       "country": "日本国",
@@ -3074,7 +3329,7 @@
       "category": "commercial"
     },
     {
-      "id": "jcg-chiba-12/25-12:30-鶴隆丸-出航",
+      "id": "jcg-chiba-12/25-13:00-鶴隆丸-出航",
       "name": "鶴隆丸",
       "callSign": "",
       "country": "JPN",
@@ -3082,7 +3337,7 @@
       "status": "出航",
       "berth": "NAA1",
       "arrival": "",
-      "departure": "2026/12/25 12:30",
+      "departure": "2026/12/25 13:00",
       "agent": "昭和日ﾀﾝ千葉㈱",
       "length": "105",
       "tonnage": "3878",
@@ -3428,29 +3683,6 @@
       "area": "千葉",
       "sourceGroup": "海上保安庁 東京湾海上交通センター",
       "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/ICHIHARA/schedule_1.html",
-      "category": "commercial"
-    },
-    {
-      "id": "jcg-uraga-12/25-10:20-ｴﾈﾙｷﾞｰｲﾉﾍﾞｰﾀｰ-北航",
-      "name": "ｴﾈﾙｷﾞｰｲﾉﾍﾞｰﾀｰ",
-      "callSign": "",
-      "country": "JPN",
-      "vesselClass": "ガスタンカー",
-      "status": "北航",
-      "berth": "根岸（根岸水路）",
-      "arrival": "2026/12/25 10:20",
-      "departure": "",
-      "agent": "",
-      "length": "299",
-      "tonnage": "121981",
-      "draft": "",
-      "pilot": "有",
-      "sizeType": "巨",
-      "nakanose": "",
-      "port": "浦賀水道・中ノ瀬航路",
-      "area": "東京湾",
-      "sourceGroup": "海上保安庁 東京湾海上交通センター",
-      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
       "category": "commercial"
     },
     {
@@ -3822,29 +4054,6 @@
       "category": "commercial"
     },
     {
-      "id": "jcg-uraga-12/26-05:00-YM-PLUM-北航",
-      "name": "YM PLUM",
-      "callSign": "",
-      "country": "LBR",
-      "vesselClass": "コンテナ船",
-      "status": "北航",
-      "berth": "東京（東京西航路）",
-      "arrival": "2026/12/26 05:00",
-      "departure": "",
-      "agent": "",
-      "length": "275",
-      "tonnage": "64254",
-      "draft": "",
-      "pilot": "有",
-      "sizeType": "巨",
-      "nakanose": "経由",
-      "port": "浦賀水道・中ノ瀬航路",
-      "area": "東京湾",
-      "sourceGroup": "海上保安庁 東京湾海上交通センター",
-      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
-      "category": "commercial"
-    },
-    {
       "id": "jcg-uraga-12/26-05:10-SUNLIGHT-ACE-北航",
       "name": "SUNLIGHT ACE",
       "callSign": "",
@@ -4190,6 +4399,52 @@
       "category": "commercial"
     },
     {
+      "id": "jcg-uraga-12/26-10:30-LNG-MALEO-北航",
+      "name": "LNG MALEO",
+      "callSign": "",
+      "country": "JPN",
+      "vesselClass": "ガスタンカー",
+      "status": "北航",
+      "berth": "富津（富津航路）",
+      "arrival": "2026/12/26 10:30",
+      "departure": "",
+      "agent": "",
+      "length": "272",
+      "tonnage": "106717",
+      "draft": "",
+      "pilot": "有",
+      "sizeType": "巨",
+      "nakanose": "経由",
+      "port": "浦賀水道・中ノ瀬航路",
+      "area": "東京湾",
+      "sourceGroup": "海上保安庁 東京湾海上交通センター",
+      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
+      "category": "commercial"
+    },
+    {
+      "id": "jcg-uraga-12/26-10:50-とよふじ丸-北航",
+      "name": "とよふじ丸",
+      "callSign": "",
+      "country": "JPN",
+      "vesselClass": "自動車運搬船",
+      "status": "北航",
+      "berth": "根岸（根岸水路）",
+      "arrival": "2026/12/26 10:50",
+      "departure": "",
+      "agent": "",
+      "length": "165",
+      "tonnage": "12687",
+      "draft": "",
+      "pilot": "×",
+      "sizeType": "",
+      "nakanose": "",
+      "port": "浦賀水道・中ノ瀬航路",
+      "area": "東京湾",
+      "sourceGroup": "海上保安庁 東京湾海上交通センター",
+      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
+      "category": "commercial"
+    },
+    {
       "id": "jcg-uraga-12/25-11:20-SUMMIT-RIVER-南航",
       "name": "SUMMIT RIVER",
       "callSign": "",
@@ -4205,6 +4460,29 @@
       "draft": "",
       "pilot": "有",
       "sizeType": "巨",
+      "nakanose": "",
+      "port": "浦賀水道・中ノ瀬航路",
+      "area": "東京湾",
+      "sourceGroup": "海上保安庁 東京湾海上交通センター",
+      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
+      "category": "commercial"
+    },
+    {
+      "id": "jcg-uraga-12/25-11:50-蓉翔丸-南航",
+      "name": "蓉翔丸",
+      "callSign": "",
+      "country": "JPN",
+      "vesselClass": "自動車運搬船",
+      "status": "南航",
+      "berth": "根岸（根岸水路）",
+      "arrival": "2026/12/25 11:50",
+      "departure": "",
+      "agent": "",
+      "length": "167",
+      "tonnage": "14790",
+      "draft": "",
+      "pilot": "×",
+      "sizeType": "",
       "nakanose": "",
       "port": "浦賀水道・中ノ瀬航路",
       "area": "東京湾",
@@ -4251,29 +4529,6 @@
       "draft": "",
       "pilot": "有",
       "sizeType": "巨",
-      "nakanose": "",
-      "port": "浦賀水道・中ノ瀬航路",
-      "area": "東京湾",
-      "sourceGroup": "海上保安庁 東京湾海上交通センター",
-      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
-      "category": "commercial"
-    },
-    {
-      "id": "jcg-uraga-12/25-13:10-蓉翔丸-南航",
-      "name": "蓉翔丸",
-      "callSign": "",
-      "country": "JPN",
-      "vesselClass": "自動車運搬船",
-      "status": "南航",
-      "berth": "根岸（根岸水路）",
-      "arrival": "2026/12/25 13:10",
-      "departure": "",
-      "agent": "",
-      "length": "167",
-      "tonnage": "14790",
-      "draft": "",
-      "pilot": "×",
-      "sizeType": "",
       "nakanose": "",
       "port": "浦賀水道・中ノ瀬航路",
       "area": "東京湾",
@@ -4535,6 +4790,29 @@
       "category": "commercial"
     },
     {
+      "id": "jcg-uraga-12/25-17:20-SEASPAN-BRAVO-南航",
+      "name": "SEASPAN BRAVO",
+      "callSign": "",
+      "country": "SGP",
+      "vesselClass": "コンテナ船",
+      "status": "南航",
+      "berth": "南本牧",
+      "arrival": "2026/12/25 17:20",
+      "departure": "",
+      "agent": "",
+      "length": "337",
+      "tonnage": "113042",
+      "draft": "",
+      "pilot": "有",
+      "sizeType": "巨",
+      "nakanose": "",
+      "port": "浦賀水道・中ノ瀬航路",
+      "area": "東京湾",
+      "sourceGroup": "海上保安庁 東京湾海上交通センター",
+      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
+      "category": "commercial"
+    },
+    {
       "id": "jcg-uraga-12/25-17:45-AQUALEGACY-南航",
       "name": "AQUALEGACY",
       "callSign": "",
@@ -4648,29 +4926,6 @@
       "sourceGroup": "海上保安庁 東京湾海上交通センター",
       "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
       "category": "cruise"
-    },
-    {
-      "id": "jcg-uraga-12/25-18:15-SEASPAN-BRAVO-南航",
-      "name": "SEASPAN BRAVO",
-      "callSign": "",
-      "country": "SGP",
-      "vesselClass": "コンテナ船",
-      "status": "南航",
-      "berth": "南本牧",
-      "arrival": "2026/12/25 18:15",
-      "departure": "",
-      "agent": "",
-      "length": "337",
-      "tonnage": "113042",
-      "draft": "",
-      "pilot": "有",
-      "sizeType": "巨",
-      "nakanose": "",
-      "port": "浦賀水道・中ノ瀬航路",
-      "area": "東京湾",
-      "sourceGroup": "海上保安庁 東京湾海上交通センター",
-      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
-      "category": "commercial"
     },
     {
       "id": "jcg-uraga-12/25-18:20-CNC-SATURN-南航",
@@ -5041,52 +5296,6 @@
       "category": "commercial"
     },
     {
-      "id": "jcg-uraga-12/26-04:50-INVICTA-南航",
-      "name": "INVICTA",
-      "callSign": "",
-      "country": "MHL",
-      "vesselClass": "コンテナ船",
-      "status": "南航",
-      "berth": "横浜（横浜航路）",
-      "arrival": "2026/12/26 04:50",
-      "departure": "",
-      "agent": "",
-      "length": "172",
-      "tonnage": "19035",
-      "draft": "",
-      "pilot": "有",
-      "sizeType": "",
-      "nakanose": "",
-      "port": "浦賀水道・中ノ瀬航路",
-      "area": "東京湾",
-      "sourceGroup": "海上保安庁 東京湾海上交通センター",
-      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
-      "category": "commercial"
-    },
-    {
-      "id": "jcg-uraga-12/26-04:55-TIDE-SAILOR-南航",
-      "name": "TIDE SAILOR",
-      "callSign": "",
-      "country": "BHS",
-      "vesselClass": "コンテナ船",
-      "status": "南航",
-      "berth": "横浜（横浜航路）",
-      "arrival": "2026/12/26 04:55",
-      "departure": "",
-      "agent": "",
-      "length": "181",
-      "tonnage": "17887",
-      "draft": "",
-      "pilot": "有",
-      "sizeType": "",
-      "nakanose": "",
-      "port": "浦賀水道・中ノ瀬航路",
-      "area": "東京湾",
-      "sourceGroup": "海上保安庁 東京湾海上交通センター",
-      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
-      "category": "commercial"
-    },
-    {
       "id": "jcg-uraga-12/26-05:55-SINOTRANS-KEELUNG-南航",
       "name": "SINOTRANS KEELUNG",
       "callSign": "",
@@ -5110,14 +5319,14 @@
       "category": "commercial"
     },
     {
-      "id": "jcg-uraga-12/26-06:00-EVER-WEB-南航",
+      "id": "jcg-uraga-12/26-06:30-EVER-WEB-南航",
       "name": "EVER WEB",
       "callSign": "",
       "country": "SGP",
       "vesselClass": "コンテナ船",
       "status": "南航",
       "berth": "南本牧",
-      "arrival": "2026/12/26 06:00",
+      "arrival": "2026/12/26 06:30",
       "departure": "",
       "agent": "",
       "length": "172",
@@ -5191,6 +5400,29 @@
       "agent": "",
       "length": "319",
       "tonnage": "114341",
+      "draft": "",
+      "pilot": "有",
+      "sizeType": "巨",
+      "nakanose": "",
+      "port": "浦賀水道・中ノ瀬航路",
+      "area": "東京湾",
+      "sourceGroup": "海上保安庁 東京湾海上交通センター",
+      "sourceUrl": "https://www6.kaiho.mlit.go.jp/tokyowan/schedule/URAGA/schedule_1.html",
+      "category": "commercial"
+    },
+    {
+      "id": "jcg-uraga-12/26-10:30-エネルギーアドバンス-南航",
+      "name": "エネルギーアドバンス",
+      "callSign": "",
+      "country": "JPN",
+      "vesselClass": "ガスタンカー",
+      "status": "南航",
+      "berth": "袖ヶ浦",
+      "arrival": "2026/12/26 10:30",
+      "departure": "",
+      "agent": "",
+      "length": "290",
+      "tonnage": "119233",
       "draft": "",
       "pilot": "有",
       "sizeType": "巨",
